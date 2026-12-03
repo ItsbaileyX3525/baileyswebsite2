@@ -1,0 +1,56 @@
+newmtl Player1Mtl
+Material Color
+Ka 0.8 0.556863 0.411765
+Kd 0.8 0.556863 0.411765
+Ks 0.0501961 0.0349404 0.0258362 
+
+d 1
+
+Ns 0
+
+map_Ka icrazybailey2991Tex.png
+map_Kd icrazybailey2991Tex.png
+map_d icrazybailey2991Tex.png
+
+newmtl Handle3Mtl
+Material Color
+Ka 0.639216 0.635294 0.647059
+Kd 0.639216 0.635294 0.647059
+Ks 0.0401077 0.0398616 0.0405998 
+
+d 1
+
+Ns 0
+
+map_Ka icrazybailey2993Tex.png
+map_Kd icrazybailey2993Tex.png
+map_d icrazybailey2993Tex.png
+
+newmtl Handle2Mtl
+Material Color
+Ka 0.639216 0.635294 0.647059
+Kd 0.639216 0.635294 0.647059
+Ks 0.0401077 0.0398616 0.0405998 
+
+d 1
+
+Ns 0
+
+map_Ka icrazybailey2992Tex.png
+map_Kd icrazybailey2992Tex.png
+map_d icrazybailey2992Tex.png
+
+newmtl Handle1Mtl
+Material Color
+Ka 0.639216 0.635294 0.647059
+Kd 0.639216 0.635294 0.647059
+Ks 0.0401077 0.0398616 0.0405998 
+
+d 1
+
+Ns 0
+
+map_Ka icrazybailey2994Tex.png
+map_Kd icrazybailey2994Tex.png
+map_d icrazybailey2994Tex.png
+
