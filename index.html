@@ -1,51 +1,81 @@
 <!doctype html>
 <html>
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script type="module" crossorigin src="/assets/index-Cmx8SBfC.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/style-9Hf7BYTk.js">
-  <link rel="stylesheet" crossorigin href="/assets/style-VM-Wnu8z.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-B9KMZu82.css">
-</head>
-<body class="m-0 bg-gray-700 text-white flex w-full h-screen overflow-clip font-fredoka">
-  <div id='stars'></div>
-  <div id='stars2'></div>
-  <div id='stars3'></div>
-  <div id="container-mover-swipe" class="absolute w-full h-full m-0 overflow-hidden"></div>
-  <div id="container-mover-slide" class="absolute w-full h-full m-0 overflow-hidden"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" crossorigin src="/assets/index-Cc69L8Kd.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/style-D2j323L9.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-IjaO-2Ol.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-B9KMZu82.css">
+  </head>
+  <body
+    class="m-0 bg-gray-700 text-white flex w-full h-screen overflow-clip font-fredoka"
+  >
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+    <div
+      id="container-mover-swipe"
+      class="absolute w-full h-full m-0 overflow-hidden"
+    ></div>
+    <div
+      id="container-mover-slide"
+      class="absolute w-full h-full m-0 overflow-hidden"
+    ></div>
 
-  <div id="outdated-text" class="hidden w-full mt-10">
-    <p class="text-center text-xl">Game outdated,  (ctrl + shift + r) to update game assets!</p>
-  </div>
-
-  <div id="main-content" class="opacity-0 hidden text-2xl flex-col w-full h-full items-start ml-12 justify-center gap-6">
-    <button class="start-game" id="roblox-btn">START</button>
-    <button class="options" id="roblox-btn">OPTIONS</button>
-    <button class="leave" id="roblox-btn">LEAVE</button>
-  </div>
-
-  <!--Settings screen-->
-
-  <div id="settings-content" class="absolute inset-0 z-10 opacity-0 hidden">
-    <div id="items" class="flex h-full flex-col pt-12 pb-4">
-      <div class="flex ml-2">
-        <p>Master volume: </p>
-        <input id="master-volume" type="range" min="0" max="100" value="60" class="w-1/5 ml-3">
-      </div>
-      <button class="leave-options mt-auto ml-12" id="roblox-btn">Return</button>
+    <div id="outdated-text" class="hidden w-full mt-10">
+      <p class="text-center text-xl">
+        Game outdated, (ctrl + shift + r) to update game assets!
+      </p>
     </div>
-  </div>
 
-  <!--Mrrp-->
+    <div
+      id="main-content"
+      class="opacity-0 hidden text-2xl flex-col w-full h-full items-start ml-12 justify-center gap-6"
+    >
+      <button class="start-game" id="roblox-btn">START</button>
+      <button class="options" id="roblox-btn">OPTIONS</button>
+      <button class="leave" id="roblox-btn">LEAVE</button>
+    </div>
 
-  <div id="load-container" class="absolute h-full w-full">
-    <div class="h-full flex flex-col justify-center items-center">
-      <div>
-        <img src="/images/hallo.gif" alt="">
+    <!--Settings screen-->
+
+    <div id="settings-content" class="absolute inset-0 z-10 opacity-0 hidden">
+      <div id="items" class="flex h-full flex-col pt-12 pb-4">
+        <div class="flex ml-2">
+          <p>Master volume:</p>
+          <input
+            id="master-volume"
+            type="range"
+            min="0"
+            max="100"
+            value="60"
+            class="w-1/5 ml-3"
+          />
+        </div>
+        <button class="leave-options mt-auto ml-12" id="roblox-btn">
+          Return
+        </button>
       </div>
+    </div>
+
+    <!--Website exclusive gaben site stuff-->
+
+    <video
+      id="valve-intro"
+      class="hidden z-1000 w-screen h-screen object-fill"
+      src="/videos/ValveIntro.webm"
+    ></video>
+
+    <!--Mrrp-->
+
+    <div id="load-container" class="absolute h-full w-full">
+      <div class="h-full flex flex-col justify-center items-center">
+        <div>
+          <img src="/images/hallo.gif" alt="" />
+        </div>
         <p id="load-text" class="text-center">Hallo</p>
+      </div>
     </div>
-  </div>
-</body>
+  </body>
 </html>
